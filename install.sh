@@ -10,7 +10,7 @@
 #   RK_PORT   local port (8787)               RK_TARGET router page (http://192.168.1.1)
 set -eu
 
-RK_BASE="${RK_BASE:-https://kareememad01.github.io/routerkick-app}"
+RK_BASE="${RK_BASE:-https://raw.githubusercontent.com/kareememad01/routerkick-app/main}"
 RK_DIR="${RK_DIR:-$HOME/routerkick}"
 RK_PORT="${RK_PORT:-8787}"
 RK_TARGET="${RK_TARGET:-http://192.168.1.1}"
